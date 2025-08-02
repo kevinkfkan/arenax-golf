@@ -1,0 +1,4 @@
+2025-07-31 03:29:50,020 - franka_golf_franka_golf_100000 - INFO - TensorBoard logging enabled: models/logs/franka_golf_100000_20250731_032950/tensorboard
+2025-07-31 03:29:50,020 - franka_golf_franka_golf_100000 - INFO - Training logger initialized for experiment: franka_golf_100000
+2025-07-31 03:29:50,020 - franka_golf_franka_golf_100000 - INFO - Log directory: models/logs/franka_golf_100000_20250731_032950
+2025-07-31 03:29:50,024 - franka_golf_franka_golf_100000 - INFO - Training started with comprehensive monitoring

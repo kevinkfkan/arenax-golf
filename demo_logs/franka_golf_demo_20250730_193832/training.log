@@ -1,0 +1,29 @@
+2025-07-30 19:38:32,207 - franka_golf_franka_golf_demo - INFO - TensorBoard logging enabled: demo_logs/franka_golf_demo_20250730_193832/tensorboard
+2025-07-30 19:38:32,207 - franka_golf_franka_golf_demo - INFO - Training logger initialized for experiment: franka_golf_demo
+2025-07-30 19:38:32,207 - franka_golf_franka_golf_demo - INFO - Log directory: demo_logs/franka_golf_demo_20250730_193832
+2025-07-30 19:38:32,207 - franka_golf_franka_golf_demo - INFO - Step 0 - loss: 0.3271, reward: -10.1481, learning_rate: 0.0003, entropy: 2.0000
+2025-07-30 19:38:32,207 - franka_golf_franka_golf_demo - INFO - Episode 0 - Reward: -11.0421, Length: 97, success: 0.0000, ball_to_hole_distance: 2.6948, action_clipping_rate: 0.3051
+2025-07-30 19:38:32,214 - franka_golf_franka_golf_demo - INFO - Evaluation at step 0 - mean_reward: -10.1757, std_reward: 1.5042, success_rate: 0.0047, mean_ball_to_hole_distance: 2.6900
+2025-07-30 19:38:32,222 - franka_golf_franka_golf_demo - INFO - Step 0 - ball_to_hole_distance: 3.1166, action_clipping_rate: 0.1620, episode_duration: 77.5217
+2025-07-30 19:38:32,229 - franka_golf_franka_golf_demo - INFO - Step 0 - elapsed_time: 0.0154, steps_per_second: 0.0000, fps: 90.6432, memory_usage_mb: 787.5008
+2025-07-30 19:38:32,247 - franka_golf_franka_golf_demo - INFO - Episode 1 - Reward: -7.1155, Length: 91, success: 0.0000, ball_to_hole_distance: 2.3221, action_clipping_rate: 0.0838
+2025-07-30 19:38:32,261 - franka_golf_franka_golf_demo - INFO - Episode 2 - Reward: -8.4537, Length: 108, success: 0.0000, ball_to_hole_distance: 2.0960, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,263 - franka_golf_franka_golf_demo - INFO - Evaluation at step 400 - mean_reward: -7.1910, std_reward: 1.2296, success_rate: 0.3248, mean_ball_to_hole_distance: 2.8600
+2025-07-30 19:38:32,278 - franka_golf_franka_golf_demo - INFO - Episode 3 - Reward: -7.2470, Length: 173, success: 0.0000, ball_to_hole_distance: 2.5109, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,292 - franka_golf_franka_golf_demo - INFO - Episode 4 - Reward: -1.6743, Length: 98, success: 0.0000, ball_to_hole_distance: 0.8127, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,294 - franka_golf_franka_golf_demo - INFO - Evaluation at step 800 - mean_reward: -1.0456, std_reward: 2.1638, success_rate: 0.4261, mean_ball_to_hole_distance: 1.4236
+2025-07-30 19:38:32,304 - franka_golf_franka_golf_demo - INFO - Step 1000 - loss: 0.0036, reward: -1.3659, learning_rate: 0.0003, entropy: 0.2707
+2025-07-30 19:38:32,307 - franka_golf_franka_golf_demo - INFO - Episode 5 - Reward: -0.0484, Length: 113, success: 0.0000, ball_to_hole_distance: 0.9091, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,309 - franka_golf_franka_golf_demo - INFO - Step 1000 - ball_to_hole_distance: 0.8444, action_clipping_rate: 0.0000, episode_duration: 60.2048
+2025-07-30 19:38:32,311 - franka_golf_franka_golf_demo - INFO - Step 1000 - elapsed_time: 0.1025, steps_per_second: 9758.6662, fps: 98.8324, memory_usage_mb: 536.2248
+2025-07-30 19:38:32,322 - franka_golf_franka_golf_demo - INFO - Episode 6 - Reward: 4.2900, Length: 87, success: 1.0000, ball_to_hole_distance: 0.3566, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,324 - franka_golf_franka_golf_demo - INFO - Evaluation at step 1200 - mean_reward: 4.7140, std_reward: 2.7245, success_rate: 0.5763, mean_ball_to_hole_distance: 0.8566
+2025-07-30 19:38:32,339 - franka_golf_franka_golf_demo - INFO - Episode 7 - Reward: 4.8820, Length: 199, success: 1.0000, ball_to_hole_distance: 0.9770, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,353 - franka_golf_franka_golf_demo - INFO - Episode 8 - Reward: 10.3339, Length: 83, success: 1.0000, ball_to_hole_distance: 0.1000, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,355 - franka_golf_franka_golf_demo - INFO - Evaluation at step 1600 - mean_reward: 9.7786, std_reward: 2.9743, success_rate: 0.8274, mean_ball_to_hole_distance: 0.1000
+2025-07-30 19:38:32,371 - franka_golf_franka_golf_demo - INFO - Episode 9 - Reward: 8.7305, Length: 100, success: 1.0000, ball_to_hole_distance: 0.1000, action_clipping_rate: 0.0000
+2025-07-30 19:38:32,380 - franka_golf_franka_golf_demo - INFO - Training dashboard created: demo_logs/franka_golf_demo_20250730_193832/dashboard.html
+2025-07-30 19:38:32,381 - franka_golf_franka_golf_demo - INFO - Metrics summary saved: demo_logs/franka_golf_demo_20250730_193832/metrics_summary.json
+2025-07-30 19:38:32,387 - franka_golf_franka_golf_demo - INFO - Metrics summary saved: demo_logs/franka_golf_demo_20250730_193832/metrics_summary.json
+2025-07-30 19:38:32,388 - franka_golf_franka_golf_demo - INFO - Training dashboard created: demo_logs/franka_golf_demo_20250730_193832/dashboard.html
+2025-07-30 19:38:32,388 - franka_golf_franka_golf_demo - INFO - Training logger closed
